@@ -81,7 +81,8 @@ h2 { font-weight: 600; font-size: 1.05rem; line-height: 1.4; letter-spacing: -.0
 .affiliation strong, .affiliation span { display: block; }
 .affiliation strong { font-weight: 600; }
 .affiliation span { color: var(--muted); }
-.bio h1 { font-size: 2.65rem; margin: 0 0 23px; }
+.bio h1 { font-size: 2.65rem; margin: 0 0 8px; }
+.bio .personal-motto { margin: 0 0 24px; color: var(--muted); font-size: .9375rem; line-height: 1.5; }
 .bio .eyebrow { color: var(--ink); }
 .bio section + section { margin-top: 23px; }
 .bio p { margin-bottom: 12px; }
@@ -222,7 +223,7 @@ h2 { font-weight: 600; font-size: 1.05rem; line-height: 1.4; letter-spacing: -.0
   .socials { grid-column: 1; grid-row: 2; margin: 10px 0 18px; }
   .profile-details { grid-column: 1; grid-row: 3; width: 200px; max-width: 100%; }
   .affiliation { grid-column: 2; margin-bottom: 8px; }
-  .bio h1 { font-size: 2.35rem; margin-bottom: 20px; }
+  .bio h1 { font-size: 2.35rem; margin-bottom: 8px; }
   .news-window { max-height: 18rem; }
   .news-list li { grid-template-columns: minmax(0, 1fr); gap: 3px; margin-bottom: 17px; }
   .page-heading { padding-top: 27px; margin-bottom: 24px; }
